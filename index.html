@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <title>VALORANT PROTOCOL | Agent Roster</title>
+    <meta name="description" content="Discover the Agents of Valorant with interactive showcases and quotes.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <div class="logo-container">
+                <svg viewBox="0 0 100 100" class="valo-logo" width="40" height="40">
+                    <path fill="currentColor"
+                        d="M99.25 48.66V10.28c0-.59-.75-.86-1.12-.39l-41.92 52.4a.627.627 0 00.49 1.02h30.29c.82 0 1.59-.37 2.1-1.01l9.57-11.96c.38-.48.59-1.07.59-1.68zM1.18 50.84C.81 50.36.44 50 .44 50s-.44.36-.07.84l32.25 40.31c.51.64 1.28 1.01 2.1 1.01h21.46c.55 0 .84-.64.49-1.07L1.18 50.84z" />
+                </svg>
+                <h1>AGENTS</h1>
+            </div>
+            <p>MEET THE VALORANT PROTOCOL</p>
+        </header>
+
+        <main id="agents-grid" class="agents-grid">
+            <div class="loader">DECRYPTING AGENT DATABASE...</div>
+        </main>
+
+        <div id="agent-modal" class="modal">
+            <div class="modal-backdrop" id="modal-backdrop"></div>
+            <div class="modal-content">
+                <button id="close-modal" class="close-btn" aria-label="Close modal">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor"
+                            d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+                    </svg>
+                </button>
+
+                <div class="agent-visuals">
+                    <div class="agent-background" id="modal-bg"></div>
+                    <img class="modal-portrait" id="modal-portrait" src="" alt="Agent Portrait" style="display: none;">
+                </div>
+
+                <div class="agent-details">
+                    <div class="role-badge">
+                        <img id="modal-role-icon" src="" alt="Role">
+                        <span id="modal-role"></span>
+                    </div>
+                    <h2 id="modal-name"></h2>
+                    <blockquote class="agent-quote" id="modal-quote"></blockquote>
+                    <p class="agent-desc" id="modal-desc"></p>
+
+                    <div class="abilities-section">
+                        <h3>ABILITIES</h3>
+                        <div class="abilities-list" id="modal-abilities">
+                            <!-- Abilities injected dynamically -->
+                        </div>
+                        <div class="ability-details" id="ability-details">
+                            <h4 id="ability-name"></h4>
+                            <p id="ability-desc"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
